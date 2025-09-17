@@ -8,7 +8,7 @@
   height: 50vh;
   background-color: coral;
 } */
-.child {
+/* .child {
   font-size: 2em;
   width: 2em;
   height: 2em;
@@ -19,4 +19,31 @@
   width: 80vw;
   height: 80vh;
   background-color: lightblue;
+} */
+
+/* .child {
+  /*khong ke thua font-size tu parent
+  font-size: 2rem;
+  width: 2rem;
+  height: 2rem;
+  background-color: coral;
+  border: 0.2rem solid black;
+}
+html {
+  font-size: 100px;
+} */
+
+html {
+  font-size: 62.5%; /*1rem = 10px*/
+}
+h1 {
+  font-size: 2rem;
+}
+p {
+  font-size: 1.6rem;
+}
+.box {
+  background-color: lightblue;
+  width: 5rem;
+  height: 5rem;
 }
